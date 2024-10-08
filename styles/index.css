@@ -1,0 +1,213 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../assets/background.jpg");
+  filter: blur(0px);
+  background-repeat: no-repeat;
+  background-size: cover;
+  animation: fade-out 4s 1 ease forwards;
+}
+
+.white-gradient {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    0deg,
+    rgba(0, 99, 185, 0.334) 20%,
+    rgba(9, 65, 121, 0) 30%,
+    rgb(173, 241, 255) 100%
+  );
+}
+
+.title {
+  position: relative;
+  text-align: center;
+  font-size: 50px;
+}
+
+.pop-up {
+  background-color: rgba(216, 54, 0, 0.701);
+  margin-top: 140px;
+  padding: 20px;
+  position: relative;
+  width: 55vh;
+  height: 20vh;
+  margin-left: auto;
+  margin-right: auto;
+  border-color: rgba(255, 0, 0, 0.541);
+  border-radius: 20px;
+  border-width: 2px;
+  border-style: solid;
+  animation: popup 4s infinite, pop-in 3s 1 ease;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  transform: scale(1.8);
+}
+
+.scammy-button {
+  padding: 5px;
+  font-size: 18px;
+  margin-left: auto;
+  margin-right: auto;
+  border-color: rgba(34, 255, 0, 0.541);
+  border-radius: 60px;
+  border-width: 2px;
+  border-style: solid;
+  transition: all 0.4s;
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+.scammy-button:hover {
+  cursor: pointer;
+  transform: scale(1.7);
+  background-color: green;
+  color: white;
+  border-color: white;
+}
+
+.fixed-image {
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+}
+
+img {
+  width: 10%;
+  position: relative;
+  display: grid;
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: 40px;
+}
+
+.fade-animation {
+  opacity: 0;
+  animation: animate-download 1.4s 6;
+}
+
+@keyframes animate-download {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+#phone {
+  visibility: hidden;
+  width: 0;
+  transition: all 1s;
+}
+
+p {
+  position: relative;
+  text-align: center;
+  margin-top: 140px;
+}
+
+.shake {
+  animation: shake 0.8s infinite;
+  text-align: center;
+}
+.shake-hard {
+  animation: shakehard 0.3s infinite;
+}
+
+.buttons-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes popup {
+  0% {
+    border-color: rgba(255, 0, 0, 0.541);
+  }
+  50% {
+    border-color: rgb(255, 0, 0);
+    transform: scale(2.1);
+  }
+  100% {
+    border-color: rgba(255, 0, 0, 0.541);
+  }
+}
+
+@keyframes fade-out {
+  0% {
+    filter: blur(1px);
+  }
+  100% {
+    filter: blur(4px);
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    transform: scale(0);
+  }
+  100% {
+    transform: scale(1.8);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 255, 13, 1);
+  }
+
+  70% {
+    box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+  }
+}
+
+@keyframes shake {
+  0% {
+    transform: scale(1);
+  }
+
+  70% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes shakehard {
+  0% {
+    transform: scale(1);
+  }
+
+  70% {
+    transform: scale(1.6);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
